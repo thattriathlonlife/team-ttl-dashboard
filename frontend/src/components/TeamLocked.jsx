@@ -11,8 +11,8 @@ export default function TeamLocked({ feature }) {
         {feature} is for Team TTL members
       </div>
       <p style={{ fontFamily: 'Barlow, sans-serif', fontSize: 15, color: '#999', lineHeight: 1.6, marginBottom: 22 }}>
-        Races, the team map, and TTL content are open to everyone. Training challenges,
-        partner deals, the gear guide, and team channels live behind team membership —
+        Races, the team map, and TTL content are open to everyone. Partner deals,
+        the gear guide, the garage sale, and team channels live behind team membership —
         that's what makes them worth having.
       </p>
       <a href="https://thattriathlonlife.com" target="_blank" rel="noopener"

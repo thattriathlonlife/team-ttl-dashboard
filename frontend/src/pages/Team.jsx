@@ -2,17 +2,16 @@ import { useState, useEffect } from 'react'
 import ErrorBoundary from '../components/ErrorBoundary'
 import { useSearchParams } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
-import Training from './Training'
 import GearHub from './GearHub'
 import TeamRoster from '../components/TeamRoster'
 import InviteModal from '../components/InviteModal'
 
 // Team hub — the 5-tab model's single home for everything member-only
-// (ACCESS-AND-UI-SPEC): Training, partner deals, the gear guide, the garage
+// (ACCESS-AND-UI-SPEC): partner deals, the gear guide, the garage
 // sale, and the roster, as segments of one page instead of three separate
-// nav destinations plus a roster buried inside Races.
+// nav destinations plus a roster buried inside Races. (The Training
+// segment was removed in Dec 2026.)
 const SEGMENTS = [
-  { id: 'training', label: 'Training' },
   { id: 'deals', label: 'Deals' },
   { id: 'gear', label: 'Gear' },
   { id: 'garage', label: 'Garage' },
@@ -43,7 +42,7 @@ export default function Team({ session, profile }) {
   const [searchParams] = useSearchParams()
   const requested = searchParams.get('tab')
   const [segment, setSegment] = useState(
-    SEGMENTS.some(s => s.id === requested) ? requested : 'training'
+    SEGMENTS.some(s => s.id === requested) ? requested : 'deals'
   )
 
   // Roster data (moved out of the Races page): loaded lazily the first time
@@ -51,8 +50,8 @@ export default function Team({ session, profile }) {
   const [roster, setRoster] = useState(null)
   const [showInvite, setShowInvite] = useState(false)
 
-  // Hub pulse (mockups, 2026-10-31): light counts so the Training segment
-  // can preview the hub's other rooms as living cards.
+  // Hub pulse (mockups, 2026-10-31): light counts so the hub's landing
+  // segment can preview the hub's other rooms as living cards.
   const [hub, setHub] = useState(null)
   useEffect(() => {
     ;(async () => {
@@ -93,7 +92,7 @@ export default function Team({ session, profile }) {
         </div>
       </div>
 
-      {segment === 'training' && hub && (
+      {segment === 'deals' && hub && (
         <div style={{ ...S.wrap, paddingTop: 0, paddingBottom: 0 }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '10px', marginBottom: '1.25rem' }}>
             <button onClick={() => setSegment('deals')} style={{ display: 'flex', alignItems: 'center', gap: '12px', background: '#161616', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '14px 16px', cursor: 'pointer', textAlign: 'left' }}>
@@ -120,12 +119,6 @@ export default function Team({ session, profile }) {
             </button>
           </div>
         </div>
-      )}
-
-      {segment === 'training' && (
-        <ErrorBoundary label="segment:training" resetKey={segment}>
-          <Training session={session} profile={profile} />
-        </ErrorBoundary>
       )}
 
       {GEAR_TAB[segment] && (

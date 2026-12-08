@@ -16,7 +16,7 @@
  * Why the service key: `race_entries` is not readable with the
  * publishable (anon) key — RLS returns zero rows silently, which would
  * produce a confidently empty map. Reads here use the service role,
- * the same credential pattern as api/strava/sync.js, and every field
+ * the same credential pattern as the other serverless functions, and every field
  * that leaves this function is an aggregate by construction.
  *
  * GET /api/embed-data -> {

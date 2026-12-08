@@ -85,7 +85,7 @@ const S = {
     background: '#161616', border: '1px solid rgba(255,255,255,0.07)',
     borderRadius: 10, padding: '1.25rem',
   },
-  // Modal overlay + box (matches ChallengeAdminModal exactly)
+  // Modal overlay + box
   overlay: {
     position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.75)',
     display: 'flex', alignItems: 'center', justifyContent: 'center',

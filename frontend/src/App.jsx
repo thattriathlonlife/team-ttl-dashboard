@@ -86,7 +86,7 @@ function AppRoutes({ session, profile, setProfile }) {
         <Route path="/messages" element={<Messaging session={session} profile={profile} onReadChannel={loadUnreadCount} />} />
         {/* Legacy routes from the 7-tab layout land on the matching
             Team hub segment so saved links keep working. */}
-        <Route path="/training" element={<Navigate to="/team?tab=training" replace />} />
+        <Route path="/training" element={<Navigate to="/team" replace />} />
         <Route path="/discounts" element={<Navigate to="/team?tab=deals" replace />} />
         <Route path="/profile" element={<ProfilePage session={session} profile={profile} onSave={handleProfileSave} />} />
         <Route path="/ops" element={profile?.role === 'admin' ? <Ops profile={profile} /> : <Navigate to="/" replace />} />
