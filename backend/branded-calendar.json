@@ -1,239 +1,9 @@
 {
  "version": 1,
- "extracted_at": "2026-11-01",
+ "extracted_at": "2027-01-01",
  "source": "ironman.com/races listing (browser extraction; see ~/workspace/team-ttl/SCRAPER-AUDIT.md Phase C)",
  "note": "Curated forward IRONMAN/70.3 calendar. Refreshed by the monthly sweep; race_date is the first day for multi-day championships.",
  "races": [
-  {
-   "slug": "im703-goa",
-   "name": "Ironman 70.3 Goa",
-   "type": "70.3",
-   "race_date": "2026-11-01",
-   "city": "Goa",
-   "country": "India",
-   "location": "Goa, GA, India",
-   "registration_url": "https://www.ironman.com/races/im703-goa"
-  },
-  {
-   "slug": "im703-kenting",
-   "name": "Ironman 70.3 Kenting",
-   "type": "70.3",
-   "race_date": "2026-11-01",
-   "city": "Kenting",
-   "country": "Chinese Taipei",
-   "location": "Kenting, Chinese Taipei",
-   "registration_url": "https://www.ironman.com/races/im703-kenting"
-  },
-  {
-   "slug": "im703-turkey",
-   "name": "Ironman 70.3 Türkiye",
-   "type": "70.3",
-   "race_date": "2026-11-01",
-   "city": "Belek",
-   "country": "Türkiye",
-   "location": "Belek, 07, Türkiye",
-   "registration_url": "https://www.ironman.com/races/im703-turkey"
-  },
-  {
-   "slug": "im-san-juan",
-   "name": "Ironman San Juan",
-   "type": "IRONMAN",
-   "race_date": "2026-11-01",
-   "city": "San Juan",
-   "country": "Argentina",
-   "location": "San Juan, Argentina",
-   "registration_url": "https://www.ironman.com/races/im-san-juan"
-  },
-  {
-   "slug": "im-florida",
-   "name": "Ironman Florida",
-   "type": "IRONMAN",
-   "race_date": "2026-11-07",
-   "city": "Panama City Beach",
-   "country": "United States",
-   "location": "Panama City Beach, FL, United States",
-   "registration_url": "https://www.ironman.com/races/im-florida"
-  },
-  {
-   "slug": "im703-campeche",
-   "name": "Ironman 70.3 Campeche",
-   "type": "70.3",
-   "race_date": "2026-11-08",
-   "city": "Campeche",
-   "country": "Mexico",
-   "location": "Campeche, CAM, Mexico",
-   "registration_url": "https://www.ironman.com/races/im703-campeche"
-  },
-  {
-   "slug": "im703-melbourne",
-   "name": "Ironman 70.3 Melbourne",
-   "type": "70.3",
-   "race_date": "2026-11-08",
-   "city": "St. Kilda",
-   "country": "Australia",
-   "location": "St. Kilda, VIC, Australia",
-   "registration_url": "https://www.ironman.com/races/im703-melbourne"
-  },
-  {
-   "slug": "im703-phu-quoc",
-   "name": "Ironman 70.3 Phu Quoc",
-   "type": "70.3",
-   "race_date": "2026-11-15",
-   "city": "Phu Quoc",
-   "country": "Vietnam",
-   "location": "Phu Quoc, Vietnam",
-   "registration_url": "https://www.ironman.com/races/im703-phu-quoc"
-  },
-  {
-   "slug": "im703-langkawi",
-   "name": "Ironman 70.3 Langkawi",
-   "type": "70.3",
-   "race_date": "2026-11-21",
-   "city": "Langkawi",
-   "country": "Malaysia",
-   "location": "Langkawi, Malaysia",
-   "registration_url": "https://www.ironman.com/races/im703-langkawi"
-  },
-  {
-   "slug": "im-malaysia",
-   "name": "Ironman Malaysia",
-   "type": "IRONMAN",
-   "race_date": "2026-11-21",
-   "city": "Langkawi",
-   "country": "Malaysia",
-   "location": "Langkawi, Malaysia",
-   "registration_url": "https://www.ironman.com/races/im-malaysia"
-  },
-  {
-   "slug": "im703-mossel-bay",
-   "name": "Ironman 70.3 Mossel Bay",
-   "type": "70.3",
-   "race_date": "2026-11-22",
-   "city": "Mossel Bay",
-   "country": "South Africa",
-   "location": "Mossel Bay, South Africa",
-   "registration_url": "https://www.ironman.com/races/im703-mossel-bay"
-  },
-  {
-   "slug": "im-cozumel",
-   "name": "Ironman Cozumel",
-   "type": "IRONMAN",
-   "race_date": "2026-11-22",
-   "city": "Cozumel",
-   "country": "Mexico",
-   "location": "Cozumel, ROO, Mexico",
-   "registration_url": "https://www.ironman.com/races/im-cozumel"
-  },
-  {
-   "slug": "im703-cartagena",
-   "name": "Ironman 70.3 Cartagena",
-   "type": "70.3",
-   "race_date": "2026-11-29",
-   "city": "Cartagena",
-   "country": "Colombia",
-   "location": "Cartagena, Colombia",
-   "registration_url": "https://www.ironman.com/races/im703-cartagena"
-  },
-  {
-   "slug": "im703-sergipe",
-   "name": "Ironman 70.3 Sergipe",
-   "type": "70.3",
-   "race_date": "2026-11-29",
-   "city": "Aracaju",
-   "country": "Brazil",
-   "location": "Aracaju, SE, Brazil",
-   "registration_url": "https://www.ironman.com/races/im703-sergipe"
-  },
-  {
-   "slug": "im703-valdivia",
-   "name": "Ironman 70.3 Valdivia",
-   "type": "70.3",
-   "race_date": "2026-11-29",
-   "city": "Valdivia",
-   "country": "Chile",
-   "location": "Valdivia, LR, Chile",
-   "registration_url": "https://www.ironman.com/races/im703-valdivia"
-  },
-  {
-   "slug": "im-valdivia",
-   "name": "Ironman Valdivia",
-   "type": "IRONMAN",
-   "race_date": "2026-11-29",
-   "city": "Valdivia",
-   "country": "Chile",
-   "location": "Valdivia, LR, Chile",
-   "registration_url": "https://www.ironman.com/races/im-valdivia"
-  },
-  {
-   "slug": "im-oman",
-   "name": "Ironman Oman",
-   "type": "IRONMAN",
-   "race_date": "2026-12-05",
-   "city": "Muscat",
-   "country": "Oman",
-   "location": "Muscat, Oman",
-   "registration_url": "https://www.ironman.com/races/im-oman"
-  },
-  {
-   "slug": "im703-la-quinta",
-   "name": "Ironman 70.3 La Quinta",
-   "type": "70.3",
-   "race_date": "2026-12-06",
-   "city": "La Quinta",
-   "country": "United States",
-   "location": "La Quinta, CA, United States",
-   "registration_url": "https://www.ironman.com/races/im703-la-quinta"
-  },
-  {
-   "slug": "im703-veracruz",
-   "name": "Ironman 70.3 Veracruz",
-   "type": "70.3",
-   "race_date": "2026-12-06",
-   "city": "Veracruz",
-   "country": "Mexico",
-   "location": "Veracruz, Mexico",
-   "registration_url": "https://www.ironman.com/races/im703-veracruz"
-  },
-  {
-   "slug": "im703-western-australia",
-   "name": "Ironman 70.3 Western Australia",
-   "type": "70.3",
-   "race_date": "2026-12-06",
-   "city": "Busselton",
-   "country": "Australia",
-   "location": "Busselton, WA, Australia",
-   "registration_url": "https://www.ironman.com/races/im703-western-australia"
-  },
-  {
-   "slug": "im-western-australia",
-   "name": "Ironman Western Australia",
-   "type": "IRONMAN",
-   "race_date": "2026-12-06",
-   "city": "Busselton",
-   "country": "Australia",
-   "location": "Busselton, WA, Australia",
-   "registration_url": "https://www.ironman.com/races/im-western-australia"
-  },
-  {
-   "slug": "im703-bahrain",
-   "name": "Ironman 70.3 Bahrain",
-   "type": "70.3",
-   "race_date": "2026-12-11",
-   "city": "Manama",
-   "country": "Bahrain",
-   "location": "Manama, Bahrain",
-   "registration_url": "https://www.ironman.com/races/im703-bahrain"
-  },
-  {
-   "slug": "im703-florida",
-   "name": "Ironman 70.3 Florida",
-   "type": "70.3",
-   "race_date": "2026-12-13",
-   "city": "Haines City",
-   "country": "United States",
-   "location": "Haines City, FL, United States",
-   "registration_url": "https://www.ironman.com/races/im703-florida"
-  },
   {
    "slug": "im703-pucon",
    "name": "Ironman 70.3 Pucon",
@@ -315,6 +85,26 @@
    "registration_url": "https://www.ironman.com/races/im-new-zealand"
   },
   {
+   "slug": "im703-chennai",
+   "name": "Ironman 70.3 Chennai",
+   "type": "70.3",
+   "race_date": "2027-03-07",
+   "city": "Chennai",
+   "country": "India",
+   "location": "Chennai, India",
+   "registration_url": "https://www.ironman.com/races/im703-chennai"
+  },
+  {
+   "slug": "im703-monterrey",
+   "name": "Ironman 70.3 Monterrey",
+   "type": "70.3",
+   "race_date": "2027-03-07",
+   "city": "Monterrey",
+   "country": "Mexico",
+   "location": "Monterrey, NLE, Mexico",
+   "registration_url": "https://www.ironman.com/races/im703-monterrey"
+  },
+  {
    "slug": "im703-punta-del-este",
    "name": "Ironman 70.3 Punta del Este",
    "type": "70.3",
@@ -393,6 +183,16 @@
    "country": "Australia",
    "location": "Geelong, VIC, Australia",
    "registration_url": "https://www.ironman.com/races/im703-geelong"
+  },
+  {
+   "slug": "im703-ha-long-bay",
+   "name": "Ironman 70.3 Ha Long Bay",
+   "type": "70.3",
+   "race_date": "2027-03-21",
+   "city": "Ha Long Bay",
+   "country": "Vietnam",
+   "location": "Ha Long Bay, Vietnam",
+   "registration_url": "https://www.ironman.com/races/im703-ha-long-bay"
   },
   {
    "slug": "im703-oceanside",
@@ -605,6 +405,16 @@
    "registration_url": "https://www.ironman.com/races/im703-chattanooga"
   },
   {
+   "slug": "im703-shanghai-chongming",
+   "name": "Ironman 70.3 Shanghai Chongming",
+   "type": "70.3",
+   "race_date": "2027-05-16",
+   "city": "Shanghai",
+   "country": "China",
+   "location": "Shanghai, China",
+   "registration_url": "https://www.ironman.com/races/im703-shanghai-chongming"
+  },
+  {
    "slug": "im-jacksonville",
    "name": "Ironman Jacksonville",
    "type": "IRONMAN",
@@ -795,6 +605,16 @@
    "registration_url": "https://www.ironman.com/races/im703-eagleman"
   },
   {
+   "slug": "im703-goseong",
+   "name": "Ironman 70.3 Goseong",
+   "type": "70.3",
+   "race_date": "2027-06-13",
+   "city": "Goseong",
+   "country": "South Korea",
+   "location": "Goseong, South Korea",
+   "registration_url": "https://www.ironman.com/races/im703-goseong"
+  },
+  {
    "slug": "im703-lake-george",
    "name": "Ironman 70.3 Lake George",
    "type": "70.3",
@@ -819,9 +639,9 @@
    "name": "Ironman Brazil",
    "type": "IRONMAN",
    "race_date": "2027-06-13",
-   "city": null,
+   "city": "Florianopolis",
    "country": "Brazil",
-   "location": "SC, Brazil",
+   "location": "Florianopolis, SC, Brazil",
    "registration_url": "https://www.ironman.com/races/im-brazil"
   },
   {
@@ -863,6 +683,16 @@
    "country": "Canada",
    "location": "Mont-Tremblant, QC, Canada",
    "registration_url": "https://www.ironman.com/races/im703-mont-tremblant"
+  },
+  {
+   "slug": "im703-ohrid",
+   "name": "Ironman 70.3 Ohrid, North Macedonia",
+   "type": "70.3",
+   "race_date": "2027-06-20",
+   "city": "Ohrid",
+   "country": "North Macedonia",
+   "location": "Ohrid, North Macedonia",
+   "registration_url": "https://www.ironman.com/races/im703-ohrid"
   },
   {
    "slug": "im703-westfriesland",
@@ -1015,6 +845,16 @@
    "registration_url": "https://www.ironman.com/races/im-vitoria"
   },
   {
+   "slug": "im703-goiania",
+   "name": "Ironman 70.3 Goiânia",
+   "type": "70.3",
+   "race_date": "2027-07-18",
+   "city": "Goiânia",
+   "country": "Brazil",
+   "location": "Goiânia, Brazil",
+   "registration_url": "https://www.ironman.com/races/im703-goiania"
+  },
+  {
    "slug": "im703-muskoka",
    "name": "Ironman 70.3 Muskoka",
    "type": "70.3",
@@ -1165,6 +1005,16 @@
    "registration_url": "https://www.ironman.com/races/im-canada-ottawa"
   },
   {
+   "slug": "im703-hradec-kralove",
+   "name": "Ironman 70.3 Hradec Králové",
+   "type": "70.3",
+   "race_date": "2027-08-15",
+   "city": "Hradec Králové",
+   "country": "Czechia",
+   "location": "Hradec Králové, Czechia",
+   "registration_url": "https://www.ironman.com/races/im703-hradec-kralove"
+  },
+  {
    "slug": "im-leeds",
    "name": "Ironman Leeds",
    "type": "IRONMAN",
@@ -1275,6 +1125,16 @@
    "registration_url": "https://www.ironman.com/races/im703-zell-am-see"
   },
   {
+   "slug": "im703-maastricht-limburg",
+   "name": "Ironman 70.3 Maastricht-Limburg",
+   "type": "70.3",
+   "race_date": "2027-09-05",
+   "city": "Maastricht",
+   "country": "Netherlands",
+   "location": "Maastricht, Netherlands",
+   "registration_url": "https://www.ironman.com/races/im703-maastricht-limburg"
+  },
+  {
    "slug": "im-knokke-heist",
    "name": "Ironman Belgium Knokke-Heist",
    "type": "IRONMAN",
@@ -1293,6 +1153,16 @@
    "country": "United States",
    "location": "Madison, WI, United States",
    "registration_url": "https://www.ironman.com/races/im703-wisconsin"
+  },
+  {
+   "slug": "im703-belgrade",
+   "name": "Ironman 70.3 Belgrade",
+   "type": "70.3",
+   "race_date": "2027-09-12",
+   "city": "Belgrade",
+   "country": "Serbia",
+   "location": "Belgrade, Serbia",
+   "registration_url": "https://www.ironman.com/races/im703-belgrade"
   },
   {
    "slug": "im703-erkner",
@@ -1475,6 +1345,16 @@
    "registration_url": "https://www.ironman.com/races/im-chattanooga"
   },
   {
+   "slug": "im703-oklahoma",
+   "name": "Ironman 70.3 Oklahoma",
+   "type": "70.3",
+   "race_date": "2027-10-03",
+   "city": "Tulsa",
+   "country": "United States",
+   "location": "Tulsa, OK, United States",
+   "registration_url": "https://www.ironman.com/races/im703-oklahoma"
+  },
+  {
    "slug": "im-barcelona",
    "name": "Ironman Calella-Barcelona",
    "type": "IRONMAN",
@@ -1535,6 +1415,16 @@
    "registration_url": "https://www.ironman.com/races/im-australia"
   },
   {
+   "slug": "im703-dhofar",
+   "name": "Ironman 70.3 Dhofar",
+   "type": "70.3",
+   "race_date": "2027-10-23",
+   "city": "Salalah",
+   "country": "Oman",
+   "location": "Salalah, Oman",
+   "registration_url": "https://www.ironman.com/races/im703-dhofar"
+  },
+  {
    "slug": "im703-cascais",
    "name": "Ironman 70.3 Portugal-Cascais",
    "type": "70.3",
@@ -1555,13 +1445,23 @@
    "registration_url": "https://www.ironman.com/races/im-cascais"
   },
   {
+   "slug": "im703-agadir",
+   "name": "Ironman 70.3 Agadir",
+   "type": "70.3",
+   "race_date": "2027-10-24",
+   "city": "Agadir",
+   "country": "Morocco",
+   "location": "Agadir, Morocco",
+   "registration_url": "https://www.ironman.com/races/im703-agadir"
+  },
+  {
    "slug": "im703-florianopolis",
    "name": "Ironman 70.3 Florianopolis",
    "type": "70.3",
    "race_date": "2027-10-24",
-   "city": null,
+   "city": "Florianopolis",
    "country": "Brazil",
-   "location": "SC, Brazil",
+   "location": "Florianopolis, SC, Brazil",
    "registration_url": "https://www.ironman.com/races/im703-florianopolis"
   },
   {
@@ -1575,6 +1475,36 @@
    "registration_url": "https://www.ironman.com/races/im-california"
   },
   {
+   "slug": "im-croatia",
+   "name": "Ironman Poreč Istria Croatia",
+   "type": "IRONMAN",
+   "race_date": "2027-10-24",
+   "city": "Porec",
+   "country": "Croatia",
+   "location": "Porec, Croatia",
+   "registration_url": "https://www.ironman.com/races/im-croatia"
+  },
+  {
+   "slug": "im703-greece",
+   "name": "Ironman 70.3 Costa Navarino, Peloponnese, Greece",
+   "type": "70.3",
+   "race_date": "2027-10-31",
+   "city": null,
+   "country": "Greece",
+   "location": "Peloponnese, Greece",
+   "registration_url": "https://www.ironman.com/races/im703-greece"
+  },
+  {
+   "slug": "im703-kenting",
+   "name": "Ironman 70.3 Kenting",
+   "type": "70.3",
+   "race_date": "2027-10-31",
+   "city": "Kenting",
+   "country": "Chinese Taipei",
+   "location": "Kenting, Chinese Taipei",
+   "registration_url": "https://www.ironman.com/races/im703-kenting"
+  },
+  {
    "slug": "im703-malaga",
    "name": "Ironman 70.3 Málaga",
    "type": "70.3",
@@ -1585,6 +1515,26 @@
    "registration_url": "https://www.ironman.com/races/im703-malaga"
   },
   {
+   "slug": "im-florida",
+   "name": "Ironman Florida",
+   "type": "IRONMAN",
+   "race_date": "2027-11-06",
+   "city": "Panama City Beach",
+   "country": "United States",
+   "location": "Panama City Beach, FL, United States",
+   "registration_url": "https://www.ironman.com/races/im-florida"
+  },
+  {
+   "slug": "im703-melbourne",
+   "name": "Ironman 70.3 Melbourne",
+   "type": "70.3",
+   "race_date": "2027-11-07",
+   "city": "St. Kilda",
+   "country": "Australia",
+   "location": "St. Kilda, VIC, Australia",
+   "registration_url": "https://www.ironman.com/races/im703-melbourne"
+  },
+  {
    "slug": "im703-waco",
    "name": "Ironman 70.3 Waco",
    "type": "70.3",
@@ -1593,6 +1543,126 @@
    "country": "United States",
    "location": "Waco, TX, United States",
    "registration_url": "https://www.ironman.com/races/im703-waco"
+  },
+  {
+   "slug": "im703-langkawi",
+   "name": "Ironman 70.3 Langkawi",
+   "type": "70.3",
+   "race_date": "2027-11-20",
+   "city": "Langkawi",
+   "country": "Malaysia",
+   "location": "Langkawi, Malaysia",
+   "registration_url": "https://www.ironman.com/races/im703-langkawi"
+  },
+  {
+   "slug": "im-malaysia",
+   "name": "Ironman Malaysia",
+   "type": "IRONMAN",
+   "race_date": "2027-11-20",
+   "city": "Langkawi",
+   "country": "Malaysia",
+   "location": "Langkawi, Malaysia",
+   "registration_url": "https://www.ironman.com/races/im-malaysia"
+  },
+  {
+   "slug": "im703-sergipe",
+   "name": "Ironman 70.3 Sergipe",
+   "type": "70.3",
+   "race_date": "2027-11-21",
+   "city": "Aracaju",
+   "country": "Brazil",
+   "location": "Aracaju, SE, Brazil",
+   "registration_url": "https://www.ironman.com/races/im703-sergipe"
+  },
+  {
+   "slug": "im-cozumel",
+   "name": "Ironman Cozumel",
+   "type": "IRONMAN",
+   "race_date": "2027-11-21",
+   "city": "Cozumel",
+   "country": "Mexico",
+   "location": "Cozumel, ROO, Mexico",
+   "registration_url": "https://www.ironman.com/races/im-cozumel"
+  },
+  {
+   "slug": "im703-cartagena",
+   "name": "Ironman 70.3 Cartagena",
+   "type": "70.3",
+   "race_date": "2027-11-28",
+   "city": "Cartagena",
+   "country": "Colombia",
+   "location": "Cartagena, Colombia",
+   "registration_url": "https://www.ironman.com/races/im703-cartagena"
+  },
+  {
+   "slug": "im703-valdivia",
+   "name": "Ironman 70.3 Valdivia",
+   "type": "70.3",
+   "race_date": "2027-11-28",
+   "city": "Valdivia",
+   "country": "Chile",
+   "location": "Valdivia, LR, Chile",
+   "registration_url": "https://www.ironman.com/races/im703-valdivia"
+  },
+  {
+   "slug": "im-valdivia",
+   "name": "Ironman Valdivia",
+   "type": "IRONMAN",
+   "race_date": "2027-11-28",
+   "city": "Valdivia",
+   "country": "Chile",
+   "location": "Valdivia, LR, Chile",
+   "registration_url": "https://www.ironman.com/races/im-valdivia"
+  },
+  {
+   "slug": "im-oman",
+   "name": "Ironman Oman",
+   "type": "IRONMAN",
+   "race_date": "2027-12-04",
+   "city": "Muscat",
+   "country": "Oman",
+   "location": "Muscat, Oman",
+   "registration_url": "https://www.ironman.com/races/im-oman"
+  },
+  {
+   "slug": "im703-la-quinta",
+   "name": "Ironman 70.3 La Quinta",
+   "type": "70.3",
+   "race_date": "2027-12-05",
+   "city": "La Quinta",
+   "country": "United States",
+   "location": "La Quinta, CA, United States",
+   "registration_url": "https://www.ironman.com/races/im703-la-quinta"
+  },
+  {
+   "slug": "im703-veracruz",
+   "name": "Ironman 70.3 Veracruz",
+   "type": "70.3",
+   "race_date": "2027-12-05",
+   "city": "Veracruz",
+   "country": "Mexico",
+   "location": "Veracruz, Mexico",
+   "registration_url": "https://www.ironman.com/races/im703-veracruz"
+  },
+  {
+   "slug": "im703-western-australia",
+   "name": "Ironman 70.3 Western Australia",
+   "type": "70.3",
+   "race_date": "2027-12-05",
+   "city": "Busselton",
+   "country": "Australia",
+   "location": "Busselton, WA, Australia",
+   "registration_url": "https://www.ironman.com/races/im703-western-australia"
+  },
+  {
+   "slug": "im-western-australia",
+   "name": "Ironman Western Australia",
+   "type": "IRONMAN",
+   "race_date": "2027-12-05",
+   "city": "Busselton",
+   "country": "Australia",
+   "location": "Busselton, WA, Australia",
+   "registration_url": "https://www.ironman.com/races/im-western-australia"
   }
  ]
 }
